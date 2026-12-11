@@ -1,0 +1,9 @@
+opencv-python>=4.8   # pictures + corner markers (cv2.aruco)
+numpy
+pillow
+pymupdf              # reads scanned PDFs
+reportlab            # only to re-make the form PDF
+fonttools            # checks which fonts have Uzbek letters
+flask                # the website
+# PyTorch (CPU is enough). Install separately, the small CPU version:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

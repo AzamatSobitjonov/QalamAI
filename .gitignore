@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+scans*/
+dataset_raw/
+dataset_clean/
+dataset_fonts/
+dataset_fonts_clean/
+dataset_pages/
+uzbek_ocr/
+all_images/
+split*/
+*.zip
+recognized.png
