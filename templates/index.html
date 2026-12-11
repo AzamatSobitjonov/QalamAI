@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>QalamAI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:980px;margin:24px auto;padding:0 16px;color:#1d2433;background:#f6f7fb}
+ h1{margin:0 0 4px;font-size:28px} .sub{color:#5b6475;margin:0 0 20px}
+ .card{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px 20px;margin-bottom:18px}
+ h2{font-size:18px;margin:0 0 12px} textarea{width:100%;height:90px;font-size:17px;padding:8px;box-sizing:border-box}
+ button{background:#2f5bea;color:#fff;border:0;border-radius:8px;padding:9px 18px;font-size:15px;cursor:pointer}
+ button.light{background:#e8ecf7;color:#1d2433} .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+ .out{font-size:24px;padding:10px 12px;background:#f2f5ff;border-radius:8px;margin-top:10px;word-wrap:break-word}
+ mark{background:#ffe27a;padding:0 2px;border-radius:3px} canvas{border:1px dashed #9aa3b8;border-radius:8px;background:#fff;touch-action:none;max-width:100%}
+ .err{color:#b42318;font-weight:600} .warn{color:#9a6700} .muted{color:#5b6475;font-size:14px}
+ .letters span{display:inline-block;margin:2px;padding:2px 6px;border-radius:5px;background:#eef6ee;font-size:18px}
+ .letters span.unsure{background:#fde8e8;color:#b42318} img.vis{max-width:100%;border-radius:8px;margin-top:10px}
+</style></head><body>
+{% macro file_result() %}
+ {% if file_error %}<p class="err">{{ file_error }}</p>{% endif %}
+ {% if file_token %}
+  <p><b>{{ file_name }}</b> &rarr; <b>{{ file_out }}</b> &middot; {{ file_changed }} {{ 'lines' if file_kind == 'PDF' else 'paragraphs / cells' }} changed</p>
+  <div class="row"><a href="/download/{{ file_token }}"><button type="button">Download {{ file_out }}</button></a></div>
+  {% if file_samples %}<p class="muted">First changes (highlighted = new letters):</p>
+  <table style="width:100%;border-collapse:collapse;font-size:15px">
+   {% for a, b in file_samples %}<tr style="border-top:1px solid #e3e6ef"><td style="padding:5px 8px;width:50%;color:#5b6475">{{ a }}</td><td style="padding:5px 8px">{{ b|safe }}</td></tr>{% endfor %}
+  </table>{% endif %}
+ {% endif %}
+{% endmacro %}
+<h1>QalamAI</h1>
+<p class="sub">Uzbek text in Cyrillic or the current Latin alphabet &rarr; the <b>new Latin alphabet</b> (Ö, Ğ, Ş, Ç)</p>
+
+<div class="card">
+ <h2>1. Paste text</h2>
+ <form method="post"><input type="hidden" name="mode" value="text">
+  <textarea name="text" placeholder="Ўзбекистон шаҳри... or Oʻzbekiston, choy...">{{ text or '' }}</textarea>
+  <div class="row"><button>Convert</button></div></form>
+ {% if text_out is defined %}
+  <div class="out">{{ text_out_html|safe }}</div>
+  <div class="row"><a class="muted" download="qalamai.txt" href="data:text/plain;charset=utf-8,{{ text_out|urlencode }}">Download .txt</a>
+  <span class="muted">Highlighted = new letters</span></div>
+ {% endif %}
+</div>
+
+<div class="card">
+ <h2>2. Photo, drawing or file</h2>
+ <p class="muted">Handwriting: upload a photo / scan or draw a word &mdash; the AI reads it. Typed file (Word, PDF, Excel, PowerPoint, .txt): the text is converted directly, tables and charts stay.</p>
+ {% if not model_ready %}<p class="warn">No trained model found yet &mdash; train one first (see README).</p>
+ {% else %}<p class="muted">Letter model: {{ model_name }}. The letter-by-letter reader needs letters written <b>separately</b>.</p>{% endif %}
+ <form method="post" enctype="multipart/form-data" id="imgform"><input type="hidden" name="mode" value="image">
+  <input type="hidden" name="drawing" id="drawing">
+  <div class="row"><b class="muted">Reader:</b>
+   <label><input type="radio" name="reader" value="words" {{ 'checked' if reader == 'words' else '' }} {{ '' if words_ready else 'disabled' }}> whole words (joined or separate){% if not words_ready %} &mdash; not trained yet{% endif %}</label>
+   <label><input type="radio" name="reader" value="letters" {{ 'checked' if reader == 'letters' else '' }}> letter by letter (separate letters)</label>
+   <label><input type="hidden" name="dictionary" value="off"><input type="checkbox" name="dictionary" value="on"> dictionary correction (helps only for words in the list)</label>
+   <label>Handwriting is in: <select name="script">
+     <option value="auto" {{ 'selected' if script not in ('lat', 'cyr') else '' }}>any alphabet</option>
+     <option value="lat" {{ 'selected' if script == 'lat' else '' }}>Latin</option>
+     <option value="cyr" {{ 'selected' if script == 'cyr' else '' }}>Cyrillic</option></select></label></div>
+  <div class="row"><input type="file" name="photo" accept="image/*,.pdf,.docx,.doc,.xlsx,.pptx,.txt"> <span class="muted">or draw below:</span></div>
+  <canvas id="pad" width="900" height="220"></canvas>
+  <div class="row"><button type="submit">Read &amp; convert</button>
+   <button type="button" class="light" onclick="clearPad()">Clear drawing</button></div>
+ </form>
+ {% if error %}<p class="err">{{ error }}</p>{% endif %}
+ {% if file_from == "photo" %}{{ file_result() }}{% endif %}
+ {% if scan_page %}<p class="muted">This PDF is a scan (no text inside), so the AI read its first page as handwriting.</p>{% endif %}
+ {% if img_out is defined %}
+  <p class="muted">What the AI read (red = not sure):</p>
+  <div class="letters">{% for c in chips %}<span class="{{ 'unsure' if c.unsure else '' }}" title="{{ (c.conf*100)|round|int }}% sure">{{ c.char }}</span>{% endfor %}</div>
+  <div class="out">{{ img_out_html|safe }}</div>
+  {% if joined %}<p class="warn">The letters look joined. QalamAI reads letters written <b>separately</b> &mdash; please write with small gaps for a reliable result.</p>{% endif %}
+  {% if unsure %}<p class="warn">Some letters are uncertain &mdash; check them, or try a clearer photo.</p>{% endif %}
+  <div class="row"><a class="muted" download="qalamai.txt" href="data:text/plain;charset=utf-8,{{ img_out|urlencode }}">Download .txt</a></div>
+  {% if rotated %}<p class="muted">The writing was sideways &mdash; QalamAI turned the picture.</p>{% endif %}
+  <p class="muted">What the AI saw (paper cleaned, grid lines and shadows removed; boxes = words found):</p>
+  <img class="vis" src="data:image/png;base64,{{ vis }}" alt="letters found">
+ {% endif %}
+</div>
+<div class="card">
+ <h2>3. Printed text &rarr; handwriting (new alphabet)</h2>
+ <p class="muted">Type or paste text in any alphabet. QalamAI writes it in the new alphabet using a volunteer's real
+  handwritten letters (the same way we make practice words to train the word AI).</p>
+ <form method="post"><input type="hidden" name="mode" value="hand">
+  <textarea name="htext" placeholder="Тошкент — Ўзбекистон пойтахти...">{{ htext or '' }}</textarea>
+  <div class="row"><button>Write it by hand</button>{% if hand_img is defined %}<span class="muted">Click again for another volunteer / other letter samples.</span>{% endif %}</div></form>
+ {% if hand_error %}<p class="err">{{ hand_error }}</p>{% endif %}
+ {% if hand_img is defined %}
+  <div class="out" style="font-size:18px">{{ hand_new }}</div>
+  <img class="vis" style="background:#fff;border:1px solid #e3e6ef" src="data:image/png;base64,{{ hand_img }}" alt="handwriting">
+  <div class="row"><a class="muted" download="qalamai_handwriting.png" href="data:image/png;base64,{{ hand_img }}">Download picture</a>
+   <span class="muted">Handwriting of volunteer #{{ hand_who }} of {{ hand_n }}. Letters are glued pictures, not real pen strokes.
+   {% if hand_missing %} No handwriting for: {{ hand_missing }}.{% endif %}</span></div>
+ {% endif %}
+</div>
+
+<div class="card" id="file">
+ <h2>4. Typed file &rarr; new alphabet (Word, PDF, Excel, PowerPoint, .txt)</h2>
+ <p class="muted">For typed documents (not photos). The text is already inside the file, so no AI reading is needed:
+  QalamAI converts the text with the rules and puts it back in the same place &mdash; tables, charts, pictures and formatting stay.
+  Old .doc files: save as .docx in Word first. Scanned PDFs (pictures of pages) have no text inside.</p>
+ <form method="post" enctype="multipart/form-data" action="/#file"><input type="hidden" name="mode" value="file">
+  <div class="row"><input type="file" name="doc" accept=".docx,.pdf,.xlsx,.pptx,.txt,.doc"><button>Convert file</button></div></form>
+ {% if file_from == "doc" %}{{ file_result() }}{% endif %}
+</div>
+<p class="muted">QalamAI &middot; SOC4040 Artificial Intelligence team project &middot; runs locally, nothing is uploaded anywhere.</p>
+<script>
+const pad = document.getElementById('pad'), ctx = pad.getContext('2d');
+let drawing = false, used = false;
+function clearPad(){ ctx.fillStyle = '#fff'; ctx.fillRect(0,0,pad.width,pad.height); used = false; }
+clearPad(); ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
+function pos(e){ const r = pad.getBoundingClientRect(), t = e.touches ? e.touches[0] : e;
+  return [(t.clientX - r.left) * pad.width / r.width, (t.clientY - r.top) * pad.height / r.height]; }
+function start(e){ drawing = true; used = true; const [x,y] = pos(e); ctx.beginPath(); ctx.moveTo(x,y); e.preventDefault(); }
+function move(e){ if(!drawing) return; const [x,y] = pos(e); ctx.lineTo(x,y); ctx.stroke(); e.preventDefault(); }
+function stop(){ drawing = false; }
+pad.addEventListener('mousedown', start); pad.addEventListener('mousemove', move); window.addEventListener('mouseup', stop);
+pad.addEventListener('touchstart', start); pad.addEventListener('touchmove', move); window.addEventListener('touchend', stop);
+document.getElementById('imgform').addEventListener('submit', () => {
+  document.getElementById('drawing').value = used ? pad.toDataURL('image/png') : ''; });
+</script>
+</body></html>
