@@ -1,0 +1,5457 @@
+{
+ "page_size_mm": [
+  210.0,
+  297.0
+ ],
+ "aruco_dict": "DICT_4X4_50",
+ "pages": [
+  {
+   "page": 1,
+   "marker_ids": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "a",
+     "base": "a",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "a",
+     "base": "a",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "a",
+     "base": "a",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "A",
+     "base": "a",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "A",
+     "base": "a",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "b",
+     "base": "b",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "b",
+     "base": "b",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "b",
+     "base": "b",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "B",
+     "base": "b",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "B",
+     "base": "b",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "c",
+     "base": "c",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "c",
+     "base": "c",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "c",
+     "base": "c",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "C",
+     "base": "c",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "C",
+     "base": "c",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "d",
+     "base": "d",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "d",
+     "base": "d",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "d",
+     "base": "d",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "D",
+     "base": "d",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "D",
+     "base": "d",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "e",
+     "base": "e",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "e",
+     "base": "e",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "e",
+     "base": "e",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "E",
+     "base": "e",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "E",
+     "base": "e",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "f",
+     "base": "f",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "f",
+     "base": "f",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "f",
+     "base": "f",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "F",
+     "base": "f",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "F",
+     "base": "f",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "g",
+     "base": "g",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "g",
+     "base": "g",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "g",
+     "base": "g",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "G",
+     "base": "g",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "G",
+     "base": "g",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "h",
+     "base": "h",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "h",
+     "base": "h",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "h",
+     "base": "h",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "H",
+     "base": "h",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "H",
+     "base": "h",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "i",
+     "base": "i",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "i",
+     "base": "i",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "i",
+     "base": "i",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "I",
+     "base": "i",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "I",
+     "base": "i",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "j",
+     "base": "j",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "j",
+     "base": "j",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "j",
+     "base": "j",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "J",
+     "base": "j",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "J",
+     "base": "j",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "k",
+     "base": "k",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "k",
+     "base": "k",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "k",
+     "base": "k",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "K",
+     "base": "k",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "K",
+     "base": "k",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "l",
+     "base": "l",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "l",
+     "base": "l",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "l",
+     "base": "l",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "L",
+     "base": "l",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "L",
+     "base": "l",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "m",
+     "base": "m",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "m",
+     "base": "m",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "m",
+     "base": "m",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "M",
+     "base": "m",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "M",
+     "base": "m",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "n",
+     "base": "n",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "n",
+     "base": "n",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "n",
+     "base": "n",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "N",
+     "base": "n",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "N",
+     "base": "n",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "o",
+     "base": "o",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "o",
+     "base": "o",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "o",
+     "base": "o",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "O",
+     "base": "o",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "O",
+     "base": "o",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "p",
+     "base": "p",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "p",
+     "base": "p",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "p",
+     "base": "p",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "P",
+     "base": "p",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "P",
+     "base": "p",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "q",
+     "base": "q",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "q",
+     "base": "q",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "q",
+     "base": "q",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Q",
+     "base": "q",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Q",
+     "base": "q",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "r",
+     "base": "r",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "r",
+     "base": "r",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "r",
+     "base": "r",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "R",
+     "base": "r",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "R",
+     "base": "r",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "s",
+     "base": "s",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "s",
+     "base": "s",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "s",
+     "base": "s",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "S",
+     "base": "s",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "S",
+     "base": "s",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "t",
+     "base": "t",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "t",
+     "base": "t",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "t",
+     "base": "t",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "T",
+     "base": "t",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "T",
+     "base": "t",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "u",
+     "base": "u",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "u",
+     "base": "u",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "u",
+     "base": "u",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "U",
+     "base": "u",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "U",
+     "base": "u",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "v",
+     "base": "v",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "v",
+     "base": "v",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "v",
+     "base": "v",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "V",
+     "base": "v",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "V",
+     "base": "v",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "x",
+     "base": "x",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "x",
+     "base": "x",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "x",
+     "base": "x",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "X",
+     "base": "x",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "X",
+     "base": "x",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "y",
+     "base": "y",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "y",
+     "base": "y",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "y",
+     "base": "y",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Y",
+     "base": "y",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Y",
+     "base": "y",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "z",
+     "base": "z",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "z",
+     "base": "z",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "z",
+     "base": "z",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Z",
+     "base": "z",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Z",
+     "base": "z",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "oʻ",
+     "base": "oʻ",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "oʻ",
+     "base": "oʻ",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "oʻ",
+     "base": "oʻ",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Oʻ",
+     "base": "oʻ",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Oʻ",
+     "base": "oʻ",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "marker_ids": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "gʻ",
+     "base": "gʻ",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "gʻ",
+     "base": "gʻ",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "gʻ",
+     "base": "gʻ",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Gʻ",
+     "base": "gʻ",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Gʻ",
+     "base": "gʻ",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ö",
+     "base": "ö",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ö",
+     "base": "ö",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ö",
+     "base": "ö",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ö",
+     "base": "ö",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ö",
+     "base": "ö",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ğ",
+     "base": "ğ",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ğ",
+     "base": "ğ",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ğ",
+     "base": "ğ",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ğ",
+     "base": "ğ",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ğ",
+     "base": "ğ",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ş",
+     "base": "ş",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ş",
+     "base": "ş",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ş",
+     "base": "ş",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ş",
+     "base": "ş",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ş",
+     "base": "ş",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ç",
+     "base": "ç",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ç",
+     "base": "ç",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "ç",
+     "base": "ç",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ç",
+     "base": "ç",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "lat",
+     "letter": "Ç",
+     "base": "ç",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "Oʻzbekiston",
+     "x": 9.0,
+     "y": 94.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "shahar",
+     "x": 107.5,
+     "y": 94.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "gʻisht",
+     "x": 9.0,
+     "y": 115.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "qoʻl",
+     "x": 107.5,
+     "y": 115.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "choy",
+     "x": 9.0,
+     "y": 136.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "Toshkent",
+     "x": 107.5,
+     "y": 136.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yomgʻir",
+     "x": 9.0,
+     "y": 157.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yulduz",
+     "x": 107.5,
+     "y": 157.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "Özbekiston",
+     "x": 9.0,
+     "y": 184.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "şahar",
+     "x": 107.5,
+     "y": 184.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "ğişt",
+     "x": 9.0,
+     "y": 205.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qöl",
+     "x": 107.5,
+     "y": 205.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "çoy",
+     "x": 9.0,
+     "y": 226.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "Toşkent",
+     "x": 107.5,
+     "y": 226.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yomğir",
+     "x": 9.0,
+     "y": 247.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yulduz",
+     "x": 107.5,
+     "y": 247.0,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "marker_ids": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "а",
+     "base": "а",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "а",
+     "base": "а",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "а",
+     "base": "а",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "А",
+     "base": "а",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "А",
+     "base": "а",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "б",
+     "base": "б",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "б",
+     "base": "б",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "б",
+     "base": "б",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Б",
+     "base": "б",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Б",
+     "base": "б",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "в",
+     "base": "в",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "в",
+     "base": "в",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "в",
+     "base": "в",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "В",
+     "base": "в",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "В",
+     "base": "в",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "г",
+     "base": "г",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "г",
+     "base": "г",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "г",
+     "base": "г",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Г",
+     "base": "г",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Г",
+     "base": "г",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "д",
+     "base": "д",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "д",
+     "base": "д",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "д",
+     "base": "д",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Д",
+     "base": "д",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Д",
+     "base": "д",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "е",
+     "base": "е",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "е",
+     "base": "е",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "е",
+     "base": "е",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Е",
+     "base": "е",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Е",
+     "base": "е",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ё",
+     "base": "ё",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ё",
+     "base": "ё",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ё",
+     "base": "ё",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ё",
+     "base": "ё",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ё",
+     "base": "ё",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ж",
+     "base": "ж",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ж",
+     "base": "ж",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ж",
+     "base": "ж",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ж",
+     "base": "ж",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ж",
+     "base": "ж",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "з",
+     "base": "з",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "з",
+     "base": "з",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "з",
+     "base": "з",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "З",
+     "base": "з",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "З",
+     "base": "з",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "и",
+     "base": "и",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "и",
+     "base": "и",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "и",
+     "base": "и",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "И",
+     "base": "и",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "И",
+     "base": "и",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "й",
+     "base": "й",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "й",
+     "base": "й",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "й",
+     "base": "й",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Й",
+     "base": "й",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Й",
+     "base": "й",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "к",
+     "base": "к",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "к",
+     "base": "к",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "к",
+     "base": "к",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "К",
+     "base": "к",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "К",
+     "base": "к",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 118.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "л",
+     "base": "л",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "л",
+     "base": "л",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "л",
+     "base": "л",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Л",
+     "base": "л",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Л",
+     "base": "л",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "м",
+     "base": "м",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "м",
+     "base": "м",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "м",
+     "base": "м",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "М",
+     "base": "м",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "М",
+     "base": "м",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 136.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "н",
+     "base": "н",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "н",
+     "base": "н",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "н",
+     "base": "н",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Н",
+     "base": "н",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Н",
+     "base": "н",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "о",
+     "base": "о",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "о",
+     "base": "о",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "о",
+     "base": "о",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "О",
+     "base": "о",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "О",
+     "base": "о",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 153.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "п",
+     "base": "п",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "п",
+     "base": "п",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "п",
+     "base": "п",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "П",
+     "base": "п",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "П",
+     "base": "п",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "р",
+     "base": "р",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "р",
+     "base": "р",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "р",
+     "base": "р",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Р",
+     "base": "р",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Р",
+     "base": "р",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 171.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "с",
+     "base": "с",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "с",
+     "base": "с",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "с",
+     "base": "с",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "С",
+     "base": "с",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "С",
+     "base": "с",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "т",
+     "base": "т",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "т",
+     "base": "т",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "т",
+     "base": "т",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Т",
+     "base": "т",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Т",
+     "base": "т",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 188.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "у",
+     "base": "у",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "у",
+     "base": "у",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "у",
+     "base": "у",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "У",
+     "base": "у",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "У",
+     "base": "у",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ф",
+     "base": "ф",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ф",
+     "base": "ф",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ф",
+     "base": "ф",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ф",
+     "base": "ф",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ф",
+     "base": "ф",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 206.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "х",
+     "base": "х",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "х",
+     "base": "х",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "х",
+     "base": "х",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Х",
+     "base": "х",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Х",
+     "base": "х",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ц",
+     "base": "ц",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ц",
+     "base": "ц",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ц",
+     "base": "ц",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ц",
+     "base": "ц",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ц",
+     "base": "ц",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 223.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ч",
+     "base": "ч",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ч",
+     "base": "ч",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ч",
+     "base": "ч",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ч",
+     "base": "ч",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ч",
+     "base": "ч",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ш",
+     "base": "ш",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ш",
+     "base": "ш",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ш",
+     "base": "ш",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ш",
+     "base": "ш",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ш",
+     "base": "ш",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 241.0,
+     "w": 15.0,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "marker_ids": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ъ",
+     "base": "ъ",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ъ",
+     "base": "ъ",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ъ",
+     "base": "ъ",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ъ",
+     "base": "ъ",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ъ",
+     "base": "ъ",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ь",
+     "base": "ь",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ь",
+     "base": "ь",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ь",
+     "base": "ь",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ь",
+     "base": "ь",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ь",
+     "base": "ь",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 31.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "э",
+     "base": "э",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "э",
+     "base": "э",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "э",
+     "base": "э",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Э",
+     "base": "э",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Э",
+     "base": "э",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ю",
+     "base": "ю",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ю",
+     "base": "ю",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ю",
+     "base": "ю",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ю",
+     "base": "ю",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ю",
+     "base": "ю",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 48.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "я",
+     "base": "я",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "я",
+     "base": "я",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "я",
+     "base": "я",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Я",
+     "base": "я",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Я",
+     "base": "я",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ў",
+     "base": "ў",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ў",
+     "base": "ў",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ў",
+     "base": "ў",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ў",
+     "base": "ў",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ў",
+     "base": "ў",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 66.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "қ",
+     "base": "қ",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "қ",
+     "base": "қ",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "қ",
+     "base": "қ",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Қ",
+     "base": "қ",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Қ",
+     "base": "қ",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ғ",
+     "base": "ғ",
+     "case": "small",
+     "rep": 1,
+     "x": 118.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ғ",
+     "base": "ғ",
+     "case": "small",
+     "rep": 2,
+     "x": 135.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ғ",
+     "base": "ғ",
+     "case": "small",
+     "rep": 3,
+     "x": 151.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ғ",
+     "base": "ғ",
+     "case": "capital",
+     "rep": 1,
+     "x": 169.5,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ғ",
+     "base": "ғ",
+     "case": "capital",
+     "rep": 2,
+     "x": 186.0,
+     "y": 83.5,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ҳ",
+     "base": "ҳ",
+     "case": "small",
+     "rep": 1,
+     "x": 20.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ҳ",
+     "base": "ҳ",
+     "case": "small",
+     "rep": 2,
+     "x": 36.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "ҳ",
+     "base": "ҳ",
+     "case": "small",
+     "rep": 3,
+     "x": 53.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ҳ",
+     "base": "ҳ",
+     "case": "capital",
+     "rep": 1,
+     "x": 71.0,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "letter",
+     "script": "cyr",
+     "letter": "Ҳ",
+     "base": "ҳ",
+     "case": "capital",
+     "rep": 2,
+     "x": 87.5,
+     "y": 101.0,
+     "w": 15.0,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "Ўзбекистон",
+     "x": 9.0,
+     "y": 129.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "шаҳар",
+     "x": 107.5,
+     "y": 129.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ғишт",
+     "x": 9.0,
+     "y": 150.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "қўл",
+     "x": 107.5,
+     "y": 150.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "чой",
+     "x": 9.0,
+     "y": 171.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "Тошкент",
+     "x": 107.5,
+     "y": 171.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ёмғир",
+     "x": 9.0,
+     "y": 192.0,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "юлдуз",
+     "x": 107.5,
+     "y": 192.0,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "marker_ids": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "республика",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "Қозоғистон",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "яшайди",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ғамхўр",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ёзувчи",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "компьютер",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "dasturxon",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "oʻquvchi",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "Ulugʻbek",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "jamiyat",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "piyoz",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "harf",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "prezident",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "musobaqa",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yoşlik",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "öqituvçi",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "hafta",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "Jizzax",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "marker_ids": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "эртага",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "шеър",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ҳаёт",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "шифо",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "станция",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "жамоа",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "goʻsht",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yoʻq",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "quyosh",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yaxshi",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "qoʻshni",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "qoʻshiq",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yoğ",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yangi",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "çiqiş",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "keçqurun",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "quş",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "çöl",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "marker_ids": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "тўй",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "оёқ",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "йўл",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "беш",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ғўза",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ўғил",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "oʻyin",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yashil",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yurish",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "eshik",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "xayr",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "koʻcha",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "keça",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "işçi",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "hikoya",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qaçon",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qayiq",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "Qarşi",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "marker_ids": [
+    28,
+    29,
+    30,
+    31
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ўқиди",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ёшлар",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "чироқ",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ҳайвон",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "қишлоқ",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "қандай",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "qayerda",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yoqimli",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "shovqin",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "shaxmat",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "toʻqqiz",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "sogʻliq",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "mehmon",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "loyiha",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "köylak",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "şifokor",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "çiroyli",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "çaqaloq",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "marker_ids": [
+    32,
+    33,
+    34,
+    35
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "объект",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "телефон",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "Фарғона",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "шошилинч",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ҳа",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ўн",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yoz",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "yuz",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "uch",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "uy",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "oq",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "osh",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "oy",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "iş",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yer",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qum",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qor",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qiz",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  },
+  {
+   "page": 10,
+   "marker_ids": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "marker_tl_mm": [
+    [
+     7.0,
+     7.0
+    ],
+    [
+     189.0,
+     7.0
+    ],
+    [
+     189.0,
+     276.0
+    ],
+    [
+     7.0,
+     276.0
+    ]
+   ],
+   "marker_size_mm": 14.0,
+   "boxes": [
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "ғоз",
+     "x": 9.0,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "шим",
+     "x": 107.5,
+     "y": 35.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "хат",
+     "x": 9.0,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "фан",
+     "x": 107.5,
+     "y": 56.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "тоғ",
+     "x": 9.0,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "cyr",
+     "text": "сўм",
+     "x": 107.5,
+     "y": 77.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "soʻz",
+     "x": 9.0,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "sen",
+     "x": 107.5,
+     "y": 104.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "men",
+     "x": 9.0,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "koʻl",
+     "x": 107.5,
+     "y": 125.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "koʻk",
+     "x": 9.0,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "old",
+     "text": "koʻz",
+     "x": 107.5,
+     "y": 146.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "yil",
+     "x": 9.0,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "boş",
+     "x": 107.5,
+     "y": 173.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "havo",
+     "x": 9.0,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qora",
+     "x": 107.5,
+     "y": 194.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "qalb",
+     "x": 9.0,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    },
+    {
+     "kind": "word",
+     "script": "new",
+     "text": "ötin",
+     "x": 107.5,
+     "y": 215.5,
+     "w": 93.5,
+     "h": 15.0
+    }
+   ]
+  }
+ ]
+}
